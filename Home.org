@@ -1,7 +1,8 @@
 * Welcome to the SWE-4-Citizen-Science wiki!
 
 ** What is this all about?
-tbd
+Using "the crowd" as a mean to collect observations within a certain area is currently explored in various fields. The European Commission funds a set of research and development projects, all flagged as "citizen observatories" projects. The goal of this repository is to provide best practices on data modeling and processing for citizen observatories. Those best practices shall help setting up and maintaining crowdsourcing systems in an effective way. The Open Geospatial Consortium (OGC) has developed a suite of standards, which, implemented and deployed, provides all functionality to cover almost all types of crowd sourcing projects. 
+The standards used in those best practices are usually general purpose standards to describe, access, or process data. They usually provide more functionality than required for crowdsourcing campaigns. To simplify the selection process for crowdsourcing system developed and operators on which parts and which options shall be used, this repository is developed. 
 
 ** What are the use cases?
 We are addressing six different use cases. Ordered by increasing complexity, those are:
