@@ -16,4 +16,4 @@ We are addressing six different use cases. Ordered by increasing complexity, tho
 
 1. *Weather station @home*: The weather station in the own garden is in focus of this use case. Here, a stationary multi-sensor observes multiple physical properties.
 
-1. *Air quality @Stockholm-2*: 
+1. *Air quality @Stockholm-2*: Same bus as before, but this time the bus serves as a platform for more than one sensor. In short: Bus = Platform, multiple sensors, multiple observed properties.
