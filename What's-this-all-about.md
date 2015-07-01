@@ -4,7 +4,7 @@ Crowdsourcing campaigns and systems include a number of components, such as a mo
 For sure, you can build a simple system with a couple of days. If you don't want to share your data or interface with others, there is no need to comply to any standards. Just send your little JSON object with the location and value parameters from the mobile app and process it on your system. Done. No need to think much about data models, services, software architecture and so on. But, if you like to share your data with others, or at least allow others to discover your data, if you want to integrate your data with processing capacities provided by others, then, well, you better have a second look at standards. 
 
 # Rational
-Many ways lead to Rome, and many options exist to model observations in the context of citizen science. Here, we will provide some details on the chose approach, and some arguments against other possible approaches. Our goal is to develop a broadly applicable solution that works in many domains and features high level interoperability between raw and processed data, even across domains. 
+Many ways lead to Rome, and many options exist to model observations in the context of citizen science. Here, we will provide some details on the chosen approach, and some arguments against other possible approaches. Our goal is to develop a broadly-applicable solution that works in many domains and features high level interoperability between components offering both raw and processed data, even across domains. 
 
 ## Every Observation Counts
 Initially, we had to answer a rather simple questions - which becomes tough the more you play around with it. 
