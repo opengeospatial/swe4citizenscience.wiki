@@ -1,4 +1,4 @@
-* What are the use cases?
+# What are the use cases?
 We are addressing six different use cases. Ordered by increasing complexity, those are:
 
 1. *Japanese Knotweed*: Being an invasive species in many areas, Japanese Knotweed is tracked by citizens exploring their environment. In short: A person walks around, spots Japanese Knotweed, and reports the finding to the system. Even shorter: Person = Sensor, mobile
