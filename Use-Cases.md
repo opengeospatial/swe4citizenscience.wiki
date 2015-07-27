@@ -13,4 +13,4 @@ We are addressing six different use cases. Ordered by increasing complexity, tho
 
 1. **Air quality @Oslo-2**: Same bus as before, but this time the bus serves as a platform for more than one sensor. In short: Bus = Platform, multiple sensors, multiple observed properties.
 
-Now that you are aware of the use cases, please continue reading the [[https://github.com/opengeospatial/swe4citizenscience/wiki/Design-Decisions][design decision page]].
+Now that you are aware of the use cases, please continue reading the [design decision page](https://github.com/opengeospatial/swe4citizenscience/wiki/Design-Decisions).
