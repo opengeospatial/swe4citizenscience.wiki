@@ -1,0 +1,1 @@
+Developing the best practices required a huge number of design decisions. There are many aspects that allow more than one solution and we expect that you will question the or other decision we took. Well, this is intended and we are more than happy to discuss each single one with you. 
